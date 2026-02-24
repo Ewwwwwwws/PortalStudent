@@ -1,0 +1,8 @@
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\bin\StudentCRUD.dll
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\bin\StudentCRUD.pdb
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\bin\StudentCRUD.xml
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\obj\Debug\StudentCRUD.Resources.resources
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\obj\Debug\StudentCRUD.vbproj.GenerateResource.Cache
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\obj\Debug\StudentCRUD.dll
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\obj\Debug\StudentCRUD.xml
+C:\Users\romeb\OneDrive\Documents\DatamexSIS\StudentCRUD\StudentCRUD\obj\Debug\StudentCRUD.pdb
